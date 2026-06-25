@@ -1,0 +1,29 @@
+{
+  "_comment_en": "This is a template. Fill it in during the setup conversation, in the user's own language.",
+  "_comment_es": "Esto es una plantilla. Se llena durante la conversación de configuración, en el idioma de la persona.",
+  "user_name": "",
+  "dimensions": [
+    {
+      "name": "Example / Ejemplo: Industry / Industria",
+      "max_points": 4,
+      "rules": "Describe in plain words what situation gives how many points. / Describe en palabras simples qué situación da cuántos puntos. Ej: 'SaaS/Fintech=4, Consulting=2, Other=0'"
+    }
+  ],
+  "scale_to": 10,
+  "bonus_max": 1,
+  "bonus_rule": "Describe when an optional bonus applies, if any. / Describe cuándo aplica un bono opcional, si aplica.",
+  "decision_bands": [
+    { "min": 8, "label": "Apply now / Aplica ya" },
+    { "min": 6, "label": "Apply with judgment / Aplica con criterio" },
+    { "min": 4, "label": "Only if urgent / Solo si hay urgencia" },
+    { "min": 0, "label": "Don't apply / No apliques" }
+  ],
+  "cv_versions": [
+    { "name": "Example / Ejemplo: CV-Technical", "when_to_use": "Roles with a strong technical component / Roles con componente técnico fuerte" }
+  ],
+  "ats_risk_notes": "Describe any pattern that historically got you zero responses (a named certification with no alternative, a repeated years-of-experience wall). / Describe qué patrones históricamente te han dado cero respuesta.",
+  "pipeline_columns": [
+    "COMPANY", "ROLE", "SALARY", "MODALITY", "TOTAL SCORE", "CV USED", "STATUS", "DATE", "NOTES"
+  ],
+  "notas_style": "Describe the tone you want for your notes, with 1-2 examples if you have a style in mind. / Describe el tono que quieres en tus notas, con 1-2 ejemplos."
+}
